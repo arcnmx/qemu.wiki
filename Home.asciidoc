@@ -1,4 +1,4 @@
-This repo contains various patches for https://qemu.org[QEMU] that I use.
+This repo contains various patches for https://www.qemu.org[QEMU] that I use.
 
 = QEMU fork navigation
 
