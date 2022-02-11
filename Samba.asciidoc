@@ -1,0 +1,4 @@
+Reconfigure QEMU's embedded smbd to allow it to follow symlinks in a share.
+
+* https://github.com/arcnmx/qemu/commits/samba-symlinks[samba-symlinks]
+* https://github.com/64kramsystem/qemu-pinning/commit/0e5cd30afe69bc15b764f946c3c4fb382739a04e[64kramsystem/samba-tweaks]

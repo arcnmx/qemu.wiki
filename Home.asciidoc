@@ -1,34 +1,18 @@
-This repo contains some patches for https://qemu.org[QEMU] that I use.
+This repo contains various patches for https://qemu.org[QEMU] that I use.
 
 = QEMU fork navigation
 
 Generic branches:
 
-* https://github.com/arcnmx/qemu/compare/upstream%2E%2E%2Earc[arc] has the various patches below preapplied
 * https://github.com/arcnmx/qemu/tree/master[master] contains boring housekeeping and CI changes
 * https://github.com/arcnmx/qemu/tree/upstream[upstream] is just a mirror of https://github.com/qemu/qemu[qemu/qemu]
 
-== -vcpu pinning
+== Patches
 
-Adds the `-vcpu 0,affinity=1` option syntax that tells qemu to assign an emulated vCPU to a particular host CPU.
-See https://github.com/64kramsystem/qemu-pinning#pinning-comamndline-options[the original README] for more usage information and tips.
+- link:vCPU[`-vcpu`] options tell QEMU to pin to host CPU cores
+- link:Samba[Samba tweaks]
 
-Relevant branches:
+== Forks
 
-* https://github.com/arcnmx/qemu/commits/pinning/master[pinning/master]
-* https://github.com/arcnmx/qemu/commits/v6.2.0-pinning[pinning/v6.2.0]
-* https://github.com/64kramsystem/qemu-pinning[64kramsystem/v6.1.0-pinning]
-* https://github.com/64kramsystem/qemu-pinning/branches/all?query=pinning[older branches]
-
-Based on the work from https://github.com/64kramsystem/qemu-pinning[64kramsystem/qemu-pinning].
-
-== samba tweaks
-
-Reconfigure QEMU's embedded smbd to allow it to follow symlinks in a share.
-
-* https://github.com/arcnmx/qemu/commits/samba-symlinks[samba-symlinks]
-* https://github.com/64kramsystem/qemu-pinning/commit/0e5cd30afe69bc15b764f946c3c4fb382739a04e[64kramsystem/samba-tweaks]
-
-== qapi-filtered
-
-https://github.com/arcnmx/qemu-qapi-filtered[arcnmx/qemu-qapi-filtered] hosts a filtered repo only containing QMP/QGA QAPI object specifications.
+* https://github.com/arcnmx/qemu/compare/upstream%2E%2E%2Earc[arc] branch has all patches pre-applied
+* https://github.com/arcnmx/qemu-qapi-filtered[arcnmx/qemu-qapi-filtered] hosts a filtered repo only containing QMP/QGA QAPI object specifications

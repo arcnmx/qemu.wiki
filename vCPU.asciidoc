@@ -1,0 +1,11 @@
+Adds the `-vcpu 0,affinity=1` option syntax that tells qemu to assign an emulated vCPU to a particular host CPU.
+See https://github.com/64kramsystem/qemu-pinning#pinning-comamndline-options[the original README] for more usage information and tips.
+
+Relevant branches:
+
+* https://github.com/arcnmx/qemu/commits/pinning/master[pinning/master]
+* https://github.com/arcnmx/qemu/commits/v6.2.0-pinning[pinning/v6.2.0]
+* https://github.com/64kramsystem/qemu-pinning[64kramsystem/v6.1.0-pinning]
+* https://github.com/64kramsystem/qemu-pinning/branches/all?query=pinning[older branches]
+
+Based on the work from https://github.com/64kramsystem/qemu-pinning[64kramsystem/qemu-pinning].
