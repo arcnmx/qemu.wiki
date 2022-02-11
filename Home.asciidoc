@@ -4,7 +4,7 @@ This repo contains various patches for https://www.qemu.org[QEMU] that I use.
 
 Generic branches:
 
-* https://github.com/arcnmx/qemu/tree/master[master] contains boring housekeeping and CI changes
+* https://github.com/arcnmx/qemu/tree/master[master] contains boring housekeeping and https://github.com/arcnmx/qemu/actions[CI] changes
 * https://github.com/arcnmx/qemu/tree/upstream[upstream] is just a mirror of https://github.com/qemu/qemu[qemu/qemu]
 
 == Patches
